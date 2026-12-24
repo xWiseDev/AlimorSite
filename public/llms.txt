@@ -1,0 +1,13 @@
+# Alimor
+
+> Alimor is a food journal and symptom tracker for iPhone. You type what you ate in your own words, note your mood and symptoms, and look back on a calendar to see patterns. There is no calorie counting and no food database to search.
+
+## App
+
+- [Alimor](https://alimor.app/): What the app does and common questions. [App Store](https://apps.apple.com/app/food-journal-alimor/id6756018932)
+
+## More
+
+- [Blog](https://alimor.app/blog/): Guides on keeping a food and symptom journal
+- [Support](https://alimor.app/support/)
+- [Privacy policy](https://alimor.app/privacy/)

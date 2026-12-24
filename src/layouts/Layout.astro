@@ -30,10 +30,13 @@ const appSchema = {
   "operatingSystem": "iOS",
   "applicationCategory": "HealthApplication",
   "description": "Food journal and meal tracker app without calorie counting. Track what you eat and how you feel to discover food-mood patterns.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
+  "url": new URL("/", Astro.site).href,
+  "downloadUrl": "https://apps.apple.com/app/food-journal-alimor/id6756018932",
+  "image": new URL("/icon.png", Astro.site).href,
+  "publisher": {
+    "@type": "Organization",
+    "name": "Alimor",
+    "url": new URL("/", Astro.site).href
   },
   "screenshot": new URL("/screenshots/main.png", Astro.site).href,
   "featureList": "Food logging, Mood tracking, Symptom tracker, Food diary, Pattern insights, CSV export"
