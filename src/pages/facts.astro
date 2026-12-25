@@ -1,0 +1,294 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const updated = { iso: "2026-12-25", label: "December 25, 2026" };
+const supportEmail = "aboyahyadev@icloud.com";
+
+const facts = {
+  version: "1.4",
+  storeUrl: "https://apps.apple.com/app/apple-store/id6756018932?pt=128082209&ct=facts-alimor&mt=8",
+  title: "Alimor facts: a food journal in your own words",
+  metaDescription: "What Alimor does and does not do, in plain words: a food journal without calorie counting. Features, Alimor Pro, languages, privacy and support.",
+  summary: "Alimor is a food journal and symptom tracker for iPhone. You type what you ate in your own words, note your mood and symptoms, and look back on a calendar to see patterns. There is no calorie counting and no food database to search.",
+  disclaimer: "Alimor is a personal food diary. It is not medical advice, and it does not diagnose or treat anything. Talk to a doctor or dietitian about symptoms, and before you cut foods out.",
+  audience: [
+    "You want to write meals in plain words, with no calories to count.",
+    "You want to see how you felt around your meals, with the times.",
+    "You want a written record to bring to an appointment.",
+  ],
+  does: [
+    {
+      title: "Write it your way",
+      text: "Type the meal as you would say it.",
+    },
+    {
+      title: "Skip the clock",
+      text: "Date and time start at now, and you can change them to an earlier moment.",
+    },
+    {
+      title: "Keep how you felt",
+      text: "Energetic, Calm, Neutral, Tired or Sluggish. The feeling is optional.",
+    },
+    {
+      title: "Keep more than meals",
+      text: "Nine categories: Breakfast, Lunch, Snack, Dinner, Drinks, Medications, Supplements, Activity and Other.",
+    },
+    {
+      title: "Type less",
+      text: "The app suggests your own earlier entries while you type.",
+    },
+    {
+      title: "Find an old meal",
+      text: "Search looks through the text of all your entries.",
+    },
+    {
+      title: "Look back on your days",
+      text: "The Calendar tab holds the last 13 months.",
+    },
+    {
+      title: "Share one day",
+      text: "Send the entries of one day from the Calendar as plain text.",
+    },
+    {
+      title: "See your week",
+      text: "The You tab shows the feeling you tapped most and the foods you logged most in the last 7 days.",
+    },
+    {
+      title: "Remember to write",
+      text: "From 1 to 5 reminders a day.",
+    },
+    {
+      title: "Start from the Home Screen",
+      text: "A widget and a Siri shortcut both open the new entry screen.",
+    },
+    {
+      title: "Make a backup file",
+      text: "You make it when you want one, to save or send yourself.",
+    },
+    {
+      title: "Bring a table to an appointment (Alimor Pro)",
+      text: "A CSV export with date, day, time, category, description and feeling.",
+    },
+    {
+      title: "See energy patterns (Alimor Pro)",
+      text: "Which kind of entry was followed by which feeling, less than 4 hours apart and at least 3 times. It is a pattern, not proof.",
+    },
+  ],
+  price: [
+    "Alimor Pro is a subscription sold through the App Store. The App Store page shows the current plans and prices in your country.",
+    "These need Alimor Pro: CSV export, energy patterns, longer periods in the You tab (14 days to 6 months), the full list of feelings and foods, and the weekly streak freeze.",
+    "These do not need Alimor Pro: writing and editing entries, the Calendar, Search, sharing a day, reminders and the backup file. Without Alimor Pro, the You tab shows one feeling and two foods.",
+  ],
+  languages: "The App Store page lists 16 languages.",
+  devices: "iPhone and iPad.",
+  privacy: [
+    "There is no account to create.",
+    "The app sends usage events to an analytics service called Mixpanel.",
+    "The App Store privacy label lists a device ID, product interaction and crash data, all under \"Data Not Linked to You\".",
+    "This is a short summary, not a full list of what the app sends.",
+  ],
+  doesNot: [
+    "It has no symptom list and no strength scale. You can type a symptom as its own entry.",
+    "It does not name a food as the cause of a symptom. Energy patterns compare the kind of entry, such as Lunch, with the feeling that followed.",
+    "It has no FODMAP ratings.",
+    "It counts no calories.",
+    "It has no food database, no barcode scanner and no meal photos.",
+    "It does not read from or write to Apple Health.",
+    "It does not sync between devices.",
+    "Search looks at the text of entries only, not at feelings, categories or times.",
+    "It cannot log a meal in the future.",
+    "It does not make a PDF. The export is one plain CSV table.",
+  ],
+  faqs: [
+    {
+      question: "Can I just write what I ate, without calories?",
+      answer: "Yes. Type the meal in your own words. There is no calorie field.",
+    },
+    {
+      question: "Can I write down IBS symptoms in it?",
+      answer: "You can type a symptom as its own entry, with the time. There is no symptom list or strength scale.",
+    },
+    {
+      question: "Will it tell me which food is my trigger?",
+      answer: "No. Nothing in the app links a named food to a symptom. It keeps the record, and you, your doctor or your dietitian read it.",
+    },
+    {
+      question: "Does it tell me if a food is low FODMAP?",
+      answer: "No. Alimor has no FODMAP ratings.",
+    },
+    {
+      question: "Can I show it to my doctor?",
+      answer: "Yes. With Alimor Pro you can export a CSV table with the date, time, category, description and feeling of each entry. Without it, you can share one day at a time from the Calendar as plain text.",
+    },
+    {
+      question: "Can I add a meal I forgot?",
+      answer: "Yes. Tap the time on a new entry and pick an earlier date and time.",
+    },
+    {
+      question: "Can I change an entry later?",
+      answer: "Yes. Tap it to open it for editing.",
+    },
+    {
+      question: "How far back can I look?",
+      answer: "The Calendar tab holds the last 13 months. Search looks through all entries.",
+    },
+    {
+      question: "Do I need an account?",
+      answer: "No.",
+    },
+    {
+      question: "How do I pay for Alimor Pro?",
+      answer: "Through a subscription in the App Store. The App Store page shows the current plans and prices in your country.",
+    },
+  ],
+};
+
+const pageUrl = new URL("/facts/", Astro.site).href;
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": pageUrl,
+  "inLanguage": "en",
+  "dateModified": updated.iso,
+  "mainEntity": facts.faqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+  }))
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Alimor", "item": new URL("/", Astro.site).href },
+    { "@type": "ListItem", "position": 2, "name": "Alimor facts", "item": pageUrl }
+  ]
+};
+
+const h2 = "text-2xl sm:text-3xl font-bold tracking-tight mb-4 sm:mb-5";
+const body = "text-[15px] sm:text-lg text-alimor-text-light leading-relaxed";
+const list = "list-disc pl-5 space-y-3 marker:text-alimor-purple";
+---
+
+<Layout
+  title={facts.title}
+  description={facts.metaDescription}
+  keywords="food journal, food diary, food diary without calories, meal journal, food and mood diary"
+>
+
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 glass safe-area-top">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 py-3 sm:py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
+      <img src="/icon.png" alt="Alimor" class="w-9 h-9 sm:w-10 sm:h-10 rounded-[10px] sm:rounded-xl shadow-sm" />
+      <span class="text-lg sm:text-xl font-semibold text-alimor-purple tracking-tight">Alimor</span>
+    </a>
+    <a
+      href="/support/"
+      class="touch-target flex items-center justify-center text-alimor-purple hover:text-alimor-purple-dark font-medium transition-colors text-sm sm:text-base"
+    >
+      Support
+    </a>
+  </div>
+</nav>
+
+<main class="pt-28 sm:pt-36 pb-16 sm:pb-24 px-5 sm:px-6">
+  <article class="max-w-3xl mx-auto space-y-12 sm:space-y-14">
+
+    <header>
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mb-5">Alimor: the facts</h1>
+      <p class="text-lg sm:text-xl leading-relaxed mb-4">{facts.summary}</p>
+      <p class="text-sm text-alimor-text-light mb-6">
+        Last updated: <time datetime={updated.iso}>{updated.label}</time>. Written for version {facts.version}.
+      </p>
+      <a href={facts.storeUrl} class="touch-target inline-flex items-center btn-hover">
+        <img src="/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" class="h-[52px]" />
+      </a>
+      <p class="mt-7 bg-white rounded-2xl border border-gray-100 p-5 sm:p-6 text-[15px] sm:text-base text-alimor-text-light leading-relaxed">
+        {facts.disclaimer}
+      </p>
+    </header>
+
+    <section>
+      <h2 class={h2}>Who it is for</h2>
+      <ul class={list}>{facts.audience.map((item) => <li class={body}>{item}</li>)}</ul>
+    </section>
+
+    <section>
+      <h2 class={h2}>What you can do with Alimor</h2>
+      <ul class={list}>
+        {facts.does.map((item) => <li class={body}><strong class="text-alimor-text">{item.title}.</strong> {item.text}</li>)}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class={h2}>What Alimor does not do</h2>
+      <ul class={list}>{facts.doesNot.map((item) => <li class={body}>{item}</li>)}</ul>
+    </section>
+
+    <section>
+      <h2 class={h2}>Price and plans</h2>
+      <div class="space-y-4">{facts.price.map((item) => <p class={body}>{item}</p>)}</div>
+    </section>
+
+    <section>
+      <h2 class={h2}>Devices and languages</h2>
+      <div class="space-y-4">
+        <p class={body}>{facts.devices}</p>
+        <p class={body}>{facts.languages}</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class={h2}>Privacy</h2>
+      <ul class={list}>{facts.privacy.map((item) => <li class={body}>{item}</li>)}</ul>
+    </section>
+
+    <section>
+      <h2 class={h2}>Questions people ask</h2>
+      <div class="space-y-7">
+        {facts.faqs.map((faq) => (
+          <div>
+            <h3 class="font-semibold text-base sm:text-lg mb-1.5">{faq.question}</h3>
+            <p class={body}>{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2 class={h2}>Support</h2>
+      <p class={body}>
+        Write to <a href={`mailto:${supportEmail}?subject=Alimor%20support`} class="text-alimor-purple hover:underline">{supportEmail}</a>
+        or visit the <a href="/support/" class="text-alimor-purple hover:underline">support page</a>.
+      </p>
+    </section>
+
+  </article>
+</main>
+
+<!-- Footer -->
+<footer class="py-10 sm:py-14 px-5 sm:px-6 bg-alimor-text text-white safe-area-bottom">
+  <div class="max-w-6xl mx-auto text-center">
+    <div class="flex items-center justify-center gap-2.5 mb-5">
+      <img src="/icon.png" alt="Alimor" class="w-9 h-9 rounded-[10px]" />
+      <span class="text-lg font-semibold">Alimor</span>
+    </div>
+    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-gray-400 text-sm mb-6">
+      <a href="/" class="hover:text-white transition-colors">Home</a>
+      <a href="/blog/" class="hover:text-white transition-colors">Blog</a>
+      <a href="/facts/" class="text-white">Facts</a>
+      <a href="/support/" class="hover:text-white transition-colors">Support</a>
+      <a href="/privacy/" class="hover:text-white transition-colors">Privacy</a>
+      <a href="/terms/" class="hover:text-white transition-colors">Terms</a>
+    </div>
+    <p class="text-gray-400 text-sm">&copy; 2026 Alimor</p>
+  </div>
+</footer>
+
+</Layout>
