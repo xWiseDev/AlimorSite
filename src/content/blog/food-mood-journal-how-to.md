@@ -61,7 +61,7 @@ After two weeks, review a week at a time (not day by day — daily data is noisy
 - **Caffeine's long tail** — that 4pm coffee showing up as restlessness at 11pm, logged as "bad sleep" the next morning.
 - **The long-gap spiral** — skipping meals, then feeling irritable and over-eating at night. The mood culprit isn't the night snack; it's the six empty hours before it.
 - **Comfort loops** — stress at midday, sugar at 3pm, guilt at 4pm. Seeing the loop written down is often what loosens it.
-- **A specific food, repeatedly** — foggy or bloated after the same ingredient. If your patterns point at gut symptoms, graduate to the more structured method in our [IBS trigger-food guide](/blog/identify-ibs-trigger-foods-food-diary/).
+- **A specific food, repeatedly** — foggy or bloated after the same ingredient. If your patterns point at gut symptoms, graduate to the more structured method in our [IBS trigger-food guide](https://alimorapp.blogspot.com/2026/12/ibs-trigger-foods-how-do-i-find-mine.html).
 
 When you spot a pattern, test it gently: change one thing for a week — a different lunch, the coffee an hour earlier — and keep logging. Confirmed improvements are the payoff of the whole practice.
 

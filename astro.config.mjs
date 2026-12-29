@@ -12,7 +12,9 @@ export default defineConfig({
       priority: 0.7,
       lastmod: new Date(),
       // /terms/ is a meta-refresh redirect to Apple's standard EULA — keep it out of the sitemap
-      filter: (page) => !page.includes('/terms'),
+      // The old IBS trigger foods page only redirects to the new article - keep it out too
+      filter: (page) =>
+        !page.includes('/terms') && !page.includes('/blog/identify-ibs-trigger-foods-food-diary'),
     })
   ],
   build: {

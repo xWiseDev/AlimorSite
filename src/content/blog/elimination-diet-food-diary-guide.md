@@ -22,7 +22,7 @@ An elimination diet sounds simple: stop eating a suspect food, see if you feel b
 
 Eliminating a food is the *expensive* part of this experiment — weeks of avoiding it, reading labels, awkward restaurant orders. You want to spend that effort on the right suspect. That's what the diary phase is for:
 
-- **It generates your suspect list from evidence.** Two weeks of logging meals and symptoms usually narrows "something I eat bothers me" down to two or three candidates. Our [IBS trigger-food guide](/blog/identify-ibs-trigger-foods-food-diary/) covers this detective phase in depth.
+- **It generates your suspect list from evidence.** Two weeks of logging meals and symptoms usually narrows "something I eat bothers me" down to two or three candidates. Our [IBS trigger-food guide](https://alimorapp.blogspot.com/2026/12/ibs-trigger-foods-how-do-i-find-mine.html) covers this detective phase in depth.
 - **It gives you a baseline to compare against.** "Am I actually better this week?" is surprisingly hard to answer from memory. A symptom log makes it a reading, not a feeling.
 - **It keeps the elimination honest.** Hidden ingredients (onion powder, whey, soy lecithin) sneak into an astonishing number of products. A written log catches the "wait, that sauce had garlic" moments that silently ruin experiments.
 

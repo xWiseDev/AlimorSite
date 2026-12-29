@@ -71,7 +71,7 @@ Whichever tool you pick, the mechanics of success are identical:
 - **Review weekly, not daily.** Patterns live in weeks; day-to-day noise will mislead you.
 - **Stay neutral.** The journal is a lab notebook, not a report card. No food is "good" or "bad" — it either works for your body or it doesn't.
 
-If gut symptoms are your main reason for journaling, our step-by-step guide to [finding your IBS trigger foods with a food diary](/blog/identify-ibs-trigger-foods-food-diary/) walks through the full method — baseline logging, weekly reviews, and testing suspects one at a time.
+If gut symptoms are your main reason for journaling, our step-by-step guide to [finding your IBS trigger foods with a food diary](https://alimorapp.blogspot.com/2026/12/ibs-trigger-foods-how-do-i-find-mine.html) shows what to write down and how to check one food against your own days.
 
 ## Bottom line
 

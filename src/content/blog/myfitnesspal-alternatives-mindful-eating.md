@@ -33,7 +33,7 @@ MyFitnessPal is very good at what it's built for: hitting calorie and macro targ
 
 ### For symptom detective work: Alimor or mySymptoms
 
-If gut symptoms are the mission, you have two solid paths. **Alimor** handles it with free-text notes — log meals normally and write symptoms as they come ("bloated by 4pm, rough"), then scan the calendar for repeats; our [IBS trigger-food guide](/blog/identify-ibs-trigger-foods-food-diary/) walks the full method. **mySymptoms** is the data-heavy alternative: structured symptom logging with correlation analysis, at the cost of a steeper, more clinical logging routine. Gentle and sustainable versus detailed and demanding — pick by your patience, not by feature lists.
+If gut symptoms are the mission, you have two solid paths. **Alimor** handles it with free-text notes — log meals normally and write symptoms as they come ("bloated by 4pm, rough"), then scan the calendar for repeats; our [IBS trigger-food guide](https://alimorapp.blogspot.com/2026/12/ibs-trigger-foods-how-do-i-find-mine.html) walks the full method. **mySymptoms** is the data-heavy alternative: structured symptom logging with correlation analysis, at the cost of a steeper, more clinical logging routine. Gentle and sustainable versus detailed and demanding — pick by your patience, not by feature lists.
 
 <aside class="not-prose my-10 glass-card rounded-2xl p-5 sm:p-6 flex items-center gap-4 sm:gap-5">
   <img src="/icon.png" alt="Alimor app icon" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl shadow-sm flex-shrink-0" />
