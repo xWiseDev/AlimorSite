@@ -10,5 +10,6 @@
 
 - [Facts](https://alimor.app/facts/): What the app does, what it does not do, Alimor Pro, privacy and common questions
 - [Blog](https://alimor.app/blog/): Guides on keeping a food and symptom journal
+- [IBS food diary guides](https://alimorapp.blogspot.com/): Filled-in examples, a one-week sheet to copy, and what to write down each day
 - [Support](https://alimor.app/support/)
 - [Privacy policy](https://alimor.app/privacy/)

@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
+import { guides, guidesUrl } from "../../data/guides";
 
 const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -113,6 +114,24 @@ const readingMinutes = (body: string) => Math.max(1, Math.round(body.split(/\s+/
     {posts.length === 0 && (
       <p class="text-center text-alimor-text-light py-16">First articles coming soon.</p>
     )}
+
+    <section class="bg-white rounded-3xl border border-gray-100 p-7 sm:p-10 mt-8 sm:mt-10">
+      <h2 class="text-2xl sm:text-[2rem] font-bold tracking-tight leading-tight mb-3">More guides</h2>
+      <p class="text-alimor-text-light text-base sm:text-lg leading-relaxed max-w-3xl mb-6">
+        Know what to write down each day in your IBS food diary, with filled-in examples and a one-week sheet to copy.
+      </p>
+      <ul class="grid sm:grid-cols-2 gap-x-10 gap-y-4 mb-7">
+        {guides.map((guide) => (
+          <li>
+            <a href={guide.url} class="block font-semibold leading-snug hover:text-alimor-purple transition-colors">{guide.title}</a>
+          </li>
+        ))}
+      </ul>
+      <a href={guidesUrl} class="text-sm text-alimor-purple font-semibold inline-flex items-center gap-1.5 hover:gap-2.5 transition-all">
+        See all IBS food diary guides
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </a>
+    </section>
   </div>
 </main>
 
